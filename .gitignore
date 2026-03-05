@@ -1,0 +1,80 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Model checkpoints & training artifacts
+# =========================
+runs/
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+
+# =========================
+# Experiment logs
+# =========================
+*.log
+*.json
+logs/
+
+# =========================
+# Dataset artifacts
+# =========================
+data/
+datasets/
+*.csv
+*.tsv
+
+# (keep your small text datasets if you want)
+!3seqs.txt
+!news.txt
+!products.txt
+
+# =========================
+# Generated outputs
+# =========================
+outputs/
+samples/
+plots/
+figures/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Build artifacts
+# =========================
+dist/
+build/
+*.egg-info/
+
+# =========================
+# Misc
+# =========================
+*.tmp
+*.swp
